@@ -33,3 +33,12 @@ En Python, los objetos se crean instanciando una clase utilizando la sintaxis `n
 Una tupla es una colección ordenada e inmutable de elementos en Python. A diferencia de las listas, las tuplas no se pueden modificar después de su creación, lo que significa que no se pueden agregar, eliminar o modificar elementos individualmente.
 
 Las tuplas se definen utilizando paréntesis `()` y pueden contener elementos de diferentes tipos. Son útiles cuando se necesita una colección de datos que no debe cambiar, como coordenadas, constantes o claves de diccionario.
+
+***
+BIBLIOGRAFIA
+
+https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/
+
+https://blog.hubspot.es/website/lista-python
+
+https://ellibrodepython.com/tuplas-python
